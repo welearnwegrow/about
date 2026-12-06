@@ -1,0 +1,627 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>We Learn, We Grow</title>
+<meta name="description" content="We Learn, We Grow is an education consultancy, founded by Jaya Ramchandani.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Jost:wght@300;400;500;600&family=Merriweather:ital,wght@0,400;0,700;1,400&display=swap">
+<style>
+/* VOICE   unhurried, warm, first person plural; a learning designer's portfolio, not a pitch
+   IDEA    a studio that learns inside client work and abstracts it into open frameworks, drawn as an architect's section drawing through a learning landscape, printed as a woodcut on handmade paper
+   PICTURE the terraced illustration at arrival; each case study is an ochre, sage or celadon wall standing on a drawn slab
+   COLOUR  handmade paper ground, WLWG ink, ochre leads, sage and celadon support, terracotta for links
+   TYPE    Merriweather 700 for statements, Jost for everything else (WLWG)
+   LAYOUT  laptop: title across the top, picture full-bleed beneath, terraces step inward; phone: one column, walls above their notes */
+:root{color-scheme:light dark;
+--paper:light-dark(#F2EBDC,#1E1B17);--paper-2:light-dark(#E9E0CC,#27231E);
+--ink:light-dark(#434343,#ECE4D4);--soft:light-dark(#5E5A53,#C9C0AF);--mute:light-dark(#6E685E,#A99F8E);
+--line:light-dark(#BFB39C,#5A5247);
+--ochre:#D99A2B;--ochre-ink:#2B2010;--sage:light-dark(#7F8F6E,#7F8F6E);--celadon:light-dark(#8FAEA3,#7E9C92);
+--terra:light-dark(#A4532B,#E0915F);--clay:#C4876F;--slab:light-dark(#434343,#ECE4D4);
+--serif:"Merriweather",Georgia,serif;--sans:"Jost","Futura",Arial,sans-serif}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:24px;scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.6 var(--sans);overflow-x:clip;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='240' height='240'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .35 0 0 0 0 .3 0 0 0 0 .2 0 0 0 .09 0'/%3E%3C/filter%3E%3Crect width='240' height='240' filter='url(%23n)'/%3E%3C/svg%3E")}
+h1,h2,h3{font-family:var(--serif);font-weight:700;line-height:1.15;letter-spacing:-.01em;margin:0;text-wrap:balance}
+p{margin:0}a{color:var(--terra);text-underline-offset:3px;text-decoration-thickness:1px}a:hover{text-decoration-thickness:2px}
+a:focus-visible,button:focus-visible{outline:2px solid var(--terra);outline-offset:3px}
+.band{padding:clamp(40px,6vw,96px) max(5vw,16px)}.in{max-width:1240px;margin:0 auto}
+.lvl{display:flex;align-items:center;gap:10px;font:300 clamp(26px,3.4vw,40px)/1.1 var(--sans);color:var(--ink);margin:0 0 clamp(24px,3vw,40px)}
+.lvl::before{content:"";width:0;height:0;border-left:9px solid transparent;border-right:9px solid transparent;border-top:12px solid var(--ochre);flex:none}
+.slab{height:14px;border-top:2px solid var(--slab);background:repeating-linear-gradient(135deg,var(--line) 0 1px,transparent 1px 7px)}
+.g{text-decoration:underline dotted var(--ochre) 2px;text-underline-offset:4px}
+.clean .g{text-decoration:none}.clean .need{display:none}
+.need{display:block;font-size:14px;line-height:1.45;color:var(--terra);border-left:2px dotted var(--terra);padding:2px 0 2px 10px;margin-top:6px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body class="clean">
+
+<style>
+.draft{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px 20px;padding:10px max(5vw,16px);background:var(--paper-2);border-bottom:1px dotted var(--line);font-size:14px;color:var(--soft)}
+.draft button{font:500 14px var(--sans);color:var(--ink);background:transparent;border:1px solid var(--line);border-radius:999px;padding:8px 16px;min-height:40px;cursor:pointer}
+.draft button:hover{border-color:var(--ochre)}
+.top{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:10px 24px;padding:22px max(5vw,16px) 0}
+.mark{font:500 16px var(--sans);color:var(--ink);text-decoration:none}
+.mark span{font-weight:300;color:var(--mute)}
+.nav{display:flex;flex-wrap:wrap;gap:4px 22px;font-size:15px}
+.nav a{color:var(--soft);text-decoration:none;padding:6px 0}.nav a:hover{color:var(--terra)}
+</style>
+<header class="top">
+  <a class="mark" href="#top">We Learn, We Grow <span>education consultancy</span></a>
+  <nav class="nav" aria-label="Sections"><a href="#with">services</a><a href="#work">frameworks</a><a href="#studio">about</a><a href="#contact">contact</a></nav>
+</header>
+
+<style>
+.hero{position:relative;padding:clamp(12px,1.5vw,24px) 0 0}
+.hin{position:relative}
+.himg{margin:0}
+.himg img{display:block;width:100%;height:auto;aspect-ratio:21/9;object-fit:cover;object-position:50% 78%}
+:root[data-theme=dark] .himg img{mix-blend-mode:normal;opacity:.85}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]) .himg img{mix-blend-mode:normal;opacity:.85}}
+.htext{position:relative;z-index:2;margin:calc(-1 * clamp(56px,6vw,110px)) 0 0 max(5vw,16px);width:min(1020px,76vw);padding:clamp(22px,2.4vw,40px) clamp(22px,2.6vw,44px);color:var(--ink);background-color:var(--celadon)}
+.htext h1{margin:0;color:var(--ink);font-size:clamp(26px,2.95vw,44px);line-height:1.25;letter-spacing:-.01em}
+@media(max-width:860px){.htext{width:auto;margin:-40px 16px 0;padding:22px}.htext h1{font-size:26px}.himg img{height:clamp(220px,52vw,360px);object-fit:cover;object-position:46% 100%}}
+</style>
+<section class="hero" id="top">
+  <div class="hin">
+    <figure class="himg"><img src="img/hero4.webp" alt="A woodcut of a contemporary school courtyard with jaali walls and a water channel: women reading and working on laptops under a tree, a teacher with students, a woman sketching by the water, and two people walking and talking." width="1456" height="816"></figure>
+    <div class="htext"><h1>We work with educational institutions and civil society organizations to build capacities for pluriversal futures.</h1></div>
+  </div>
+</section>
+
+<style>
+.band-img{margin:0 0 clamp(20px,3vw,36px)}.band-img img{display:block;width:100%;height:auto;mix-blend-mode:multiply}
+:root[data-theme=dark] .band-img img{mix-blend-mode:normal;opacity:.85}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]) .band-img img{mix-blend-mode:normal;opacity:.85}}
+@media(max-width:600px){.band-img img{height:180px;object-fit:cover;object-position:0 50%}}
+.how .intro{max-width:62ch;color:var(--soft);font-size:18px;margin-bottom:clamp(28px,4vw,48px)}
+.how .intro b{color:var(--ink);font-weight:500}
+.loop{position:relative;list-style:none;margin:0;padding:64px 0 0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px}
+.loop::after{content:"";position:absolute;left:56px;right:calc((100% - 72px)/4 - 56px);top:20px;height:40px;border:2px dashed var(--line);border-bottom:0;border-radius:32px 32px 0 0;pointer-events:none}
+.loop::before{content:"";position:absolute;left:51px;top:56px;border:6px solid transparent;border-top:8px solid var(--line);border-bottom:0;pointer-events:none}
+.loop li{position:relative;display:flex;flex-direction:column;gap:10px;padding-right:12px}
+.loop li:not(:last-of-type)::after{content:"";position:absolute;top:56px;left:120px;right:-12px;border-top:2px dotted var(--line)}
+.loop .o{width:112px;height:112px;margin:0;border-radius:50%;border:3px dotted var(--ochre);display:grid;place-items:center;font:300 15px/1.2 var(--sans);text-align:center;padding:8px;background:var(--paper);position:relative;z-index:1}
+.loop li:nth-child(2) .o{border-color:var(--sage)}.loop li:nth-child(3) .o{border-color:var(--celadon)}.loop li:nth-child(4) .o{border-color:var(--terra)}
+.loop h3{font-size:20px}.loop h3.o{font:500 15px/1.25 var(--sans);color:var(--ink);padding:12px}
+.loop p{font-size:15.5px;color:var(--soft);line-height:1.55}
+.back{position:absolute;z-index:1;left:50%;top:9px;transform:translate(-50%,0);background:var(--paper);padding:0 12px;font-size:14px;color:var(--mute);white-space:nowrap}
+.practices{list-style:none;margin:clamp(36px,5vw,64px) 0 0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-top:2px solid var(--slab)}
+.practices li{padding:18px 20px 0 0;font-size:15.5px;color:var(--soft);line-height:1.55}
+.practices li+li{padding-left:20px;border-left:1px dotted var(--line)}
+.practices b{display:block;font:700 17px/1.3 var(--serif);color:var(--ink);margin-bottom:6px}
+@media(max-width:900px){.loop,.practices{grid-template-columns:repeat(2,minmax(0,1fr))}.practices li:nth-child(n){padding:18px 16px 8px 0;border-left:0}.practices li:nth-child(even){padding-left:16px;border-left:1px dotted var(--line)}}
+@media(max-width:520px){.loop,.practices{grid-template-columns:minmax(0,1fr)}.practices li:nth-child(n){padding-left:0;border-left:0}.loop li{display:grid;grid-template-columns:96px minmax(0,1fr);gap:4px 16px}.loop .o{width:96px;height:96px;grid-row:span 2}.loop h3.o{font-size:13.5px;padding:8px}}
+</style>
+
+
+<style>
+.quotes{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(28px,3vw,48px) clamp(32px,4vw,64px);margin:clamp(36px,4vw,56px) 0 8px}
+.quotes figure{margin:0;padding-top:18px;border-top:2px solid var(--slab)}
+.quotes blockquote{margin:0;font:400 clamp(16px,1.25vw,18.5px)/1.6 var(--serif);color:var(--ink)}
+.quotes blockquote::before{content:"\201C"}.quotes blockquote::after{content:"\201D"}
+.quotes figcaption{margin-top:12px;font-size:14px;color:var(--mute)}
+@media(max-width:820px){.quotes{grid-template-columns:minmax(0,1fr)}}
+.svcs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));grid-template-rows:auto auto;grid-auto-flow:column;column-gap:clamp(20px,2.4vw,36px);margin-top:clamp(24px,3vw,40px);align-items:stretch}
+.svc-col{display:contents}
+.svc{padding:clamp(22px,2.4vw,34px);color:var(--ochre-ink);background:var(--clay);min-height:clamp(220px,18vw,260px);display:flex;flex-direction:column;gap:14px}
+.s2 .svc{background:var(--sage)}.s3 .svc{background:var(--ochre)}
+.svc h3{font-size:clamp(24px,2.3vw,32px);color:var(--ochre-ink)}
+.svc p{font-size:16px;line-height:1.55;margin:0}
+.svc-who{padding-top:18px}
+.svc-who-h{font:500 13px var(--sans);letter-spacing:.06em;text-transform:uppercase;color:var(--mute);margin:0 0 6px}
+.svc-who ul{list-style:none;margin:0;padding:0}
+.svc-who li{border-bottom:1px dotted var(--line)}
+.svc-who summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:baseline;gap:12px;min-height:44px;padding:10px 0;font:500 16.5px/1.35 var(--sans);color:var(--ink)}
+.svc-who summary::-webkit-details-marker{display:none}
+.svc-who summary::after{content:"+";flex:none;font:300 22px/1 var(--sans);color:var(--terra)}
+.svc-who details[open] summary::after{content:"\2013"}
+.svc-who summary:hover{color:var(--terra)}
+.svc-who summary:focus-visible{outline:2px solid var(--terra);outline-offset:2px}
+.svc-who details p{margin:0 0 14px;font-size:15px;line-height:1.55;color:var(--soft)}
+.praise{margin-top:clamp(48px,6vw,88px)}
+.feat{margin:0;display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:12px clamp(32px,4vw,64px);align-items:start;border-top:2px solid var(--slab);padding-top:24px}
+.pull{grid-row:span 2;margin:0;font:700 clamp(30px,3.6vw,52px)/1.15 var(--serif);color:var(--ink);letter-spacing:-.01em}
+.pull::before{content:"\201C"}.pull::after{content:"\201D"}
+.feat blockquote,.more-q blockquote{margin:0;font:400 15.5px/1.6 var(--serif);color:var(--soft)}
+.feat blockquote::before,.more-q blockquote::before{content:"\201C"}.feat blockquote::after,.more-q blockquote::after{content:"\201D"}
+.feat figcaption,.more-q figcaption{font-size:14px;color:var(--mute)}
+.more-q{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(24px,3vw,48px);margin-top:clamp(36px,4vw,56px)}
+.more-q figure{margin:0;padding-top:16px;border-top:1px dotted var(--line);display:flex;flex-direction:column;gap:12px}
+@media(max-width:860px){
+.svcs{grid-template-columns:minmax(0,1fr);grid-template-rows:none;grid-auto-flow:row}.svc-who{padding-bottom:28px}
+.svc{min-height:0}
+.feat{grid-template-columns:minmax(0,1fr)}
+.pull{grid-row:auto}
+.more-q{grid-template-columns:minmax(0,1fr);gap:24px;margin-top:32px}
+.more-q figure{scroll-snap-align:start}
+}
+.offer{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:16px 48px;padding:28px 0;border-bottom:1px dotted var(--line)}
+.offers-wrap{border-top:2px solid var(--slab)}
+.offer h3{font-size:clamp(22px,2.2vw,28px);margin-bottom:10px;display:flex;align-items:center;gap:12px}
+.offer h3::before{content:"";flex:none;width:22px;height:22px;border-radius:50%;border:3px dotted var(--ochre)}
+.offer:nth-child(2) h3::before{border-color:var(--sage)}.offer:nth-child(3) h3::before{border-color:var(--celadon)}.offer:nth-child(4) h3::before{border-color:var(--terra)}
+.offer .what{color:var(--soft);font-size:16px;line-height:1.55;max-width:40ch}
+.offer .what+.what{margin-top:8px;font-size:15px;color:var(--mute)}
+.who{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px 36px;align-content:start}
+.who li{display:block;font-size:15.5px;line-height:1.5;color:var(--soft)}
+.who b{display:block;font-weight:500;color:var(--ink);font-size:16.5px}
+.with{padding-top:clamp(20px,3vw,40px)}
+.who-d>summary{list-style:none;cursor:pointer;display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:44px;padding:8px 0;border-top:1px dotted var(--line);font:500 15px var(--sans);color:var(--ink)}
+.who-d>summary::-webkit-details-marker{display:none}
+.who-d>summary::after{content:"+";font:300 24px/1 var(--sans);color:var(--terra)}
+.who-d[open]>summary::after{content:"\2013"}
+.who-d[open]>summary{margin-bottom:12px}
+.who-d>summary:hover{color:var(--terra)}
+.who-d>summary:focus-visible{outline:2px solid var(--terra);outline-offset:3px}
+@media(min-width:821px){.who-d>summary{display:none}}
+@media(max-width:820px){.offer{gap:12px;padding:24px 0 16px}}
+@media(max-width:600px){.hero img{height:200px;object-fit:cover}}
+.with .lead{max-width:62ch;color:var(--soft);font-size:18px;margin-bottom:clamp(24px,3vw,36px)}
+@media(max-width:820px){.offer{grid-template-columns:minmax(0,1fr)}.offer .what{max-width:none}}
+@media(max-width:600px){.who{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band with" id="with">
+  <div class="in">
+    <h2 class="lvl">services</h2>
+    <p class="lead">Three ways to work with us, and some of the organizations we have done that work with.</p>
+    <div class="svcs">
+      <div class="svc-col s1">
+        <article class="svc"><h3>strategy and program design</h3><p>For leaders deciding where a school, program or network should go next: strategic direction, pathway and fellowship design, curriculum review and assessment frameworks. We integrate adult learning frameworks, systems thinking and participatory design.</p></article>
+        <div class="svc-who"><p class="svc-who-h">Who we've done this with</p>
+          <ul>
+            <li><details><summary>Papagoya Microschools</summary><p>Designed the new high school pathway through a participatory, multi-stakeholder process.</p></details></li>
+            <li><details><summary>Global Initiative Against Transnational Organized Crime (Resilience Fund)</summary><p>Designed the 2024 fellowship on fragility and systems change: concept note, call for participants and capacity-building for 10 fellows. Ongoing mentoring of field teams.</p></details></li>
+            <li><details><summary>Learn Through Stories (LETS)</summary><p>Business strategy for taking a research-based program into the social sector, an assessment framework and policy, and collaborative strategy workshops. On the board of advisors since 2021.</p></details></li>
+            <li><details><summary>astroEDU</summary><p>Editor-at-large and adviser on a platform where educators discover, review and remix activities.</p></details></li>
+          </ul>
+        </div>
+      </div>
+      <div class="svc-col s2">
+        <article class="svc"><h3>curriculum and course development</h3><p>For schools and organizations that need courses, curricula or interdisciplinary units designed or rebuilt, in person or online, from lesson plans to hands-on learning kits.</p></article>
+        <div class="svc-who"><p class="svc-who-h">Who we've done this with</p>
+          <ul>
+            <li><details><summary>UWC Atlantic College</summary><p>Designed courses on complex adaptive systems, futures thinking and storytelling, and coached students through their own interventions in complex systems.</p></details></li>
+            <li><details><summary>United Nations International School</summary><p>Designed interdisciplinary units on the Future of Energy and the Future of Transport, based on NGSS standards.</p></details></li>
+            <li><details><summary>The School of Humanity</summary><p>Designed live and self-paced online courses on Chemistry for a Sustainable Future and Protecting Our Oceans, for a global online high school.</p></details></li>
+            <li><details><summary>Crimson Interactive</summary><p>Designed a project-based, after-school entrepreneurship curriculum for high school students, with 21 lesson plans.</p></details></li>
+          </ul>
+        </div>
+      </div>
+      <div class="svc-col s3">
+        <article class="svc"><h3>professional development</h3><p>Workshops, short courses and peer coaching for teams of teachers, staff and leaders building new capacities together. More than 400 people have taken part.</p></article>
+        <div class="svc-who"><p class="svc-who-h">Who we've done this with</p>
+          <ul>
+            <li><details><summary>Luminate, Omidyar Network</summary><p>Workshops on Shifting Power in the Room, in collaboration with Heather Gross.</p></details></li>
+            <li><details><summary>The Gender Lab</summary><p>Built their internal learning program and trained staff in learning how to learn and peer coaching.</p></details></li>
+            <li><details><summary>Sunaparanta Centre for the Arts</summary><p>Workshops on making collaborations work, for young artists in the annual SAIL program, 2021–2024.</p></details></li>
+            <li><details><summary>Teach For India (Firki)</summary><p>Workshops for teachers and school leaders on AI use and deciding together.</p></details></li>
+            <li><details><summary>Indian Principals Network</summary><p>Workshops for teachers and school leaders on interdisciplinary learning and AI use.</p></details></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+    <div class="praise">
+      <figure class="feat"><p class="pull">Jaya is an asset, truly.</p><blockquote>The clarity with which Jaya has outlined a business strategy and its implementation for our developed research solution so it could translate onto the social space effectively, has been striking all through. She has also been a driving force in designing a robust assessment framework that could measure how our education solution impacted children and teachers. Jaya is an asset, truly.</blockquote><figcaption>Gayathri Thakoor, Chief Executive Officer, Learn Through Stories Foundation</figcaption></figure>
+      <div class="more-q">
+        <figure><blockquote>Jaya Ramchandani is a wonderful, engaging, and thoughtful educator, who cares deeply about her students and what/how she teaches. She creates a positive and supportive learning environment, with high student engagement, and is eager to collaborate with her colleagues whenever possible to help move the conversation forward on best practices.</blockquote><figcaption>Antoine Delaitre, Principal, United Nations International School</figcaption></figure>
+        <figure><blockquote>Jaya Ramchandani is a young visionary, and the kind of person we need to lead a new generation of ideas and practices. I will be interested to follow her career and collaborate with her as the opportunities arise.</blockquote><figcaption>Lina Vincent, Curator and Program Manager, Sunaparanta Goa Centre for the Arts</figcaption></figure>
+        <figure><blockquote>The very best in business for lifelong learning frameworks with an interdisciplinary approach. Delivers with experience and compassion, clear and clean, now and near-future facing strategies to win in the 21st century.</blockquote><figcaption>Shazeb Shaikh, Creative, Communication and Culture Leader</figcaption></figure>
+      </div>
+    </div>
+  </div>
+</section>
+<div class="slab"></div>
+
+
+<style>
+.work .in{display:flex;flex-direction:column;gap:clamp(48px,6vw,88px)}
+.how{padding-bottom:clamp(40px,5vw,72px)}
+.how .sub-h{margin-bottom:14px}
+.work .in>.sub-h{margin-bottom:calc(-1 * clamp(28px,4vw,64px))}
+.work .in>.lvl{margin-bottom:calc(clamp(24px,3vw,40px) - clamp(48px,6vw,88px))}
+.ks .sub-h{margin-bottom:18px}
+.case{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:0;align-items:stretch}
+.case:nth-child(3){margin-left:clamp(0px,4vw,56px)}.case:nth-child(4){margin-left:clamp(0px,8vw,112px)}
+.wimg{display:block;width:100%;height:auto;aspect-ratio:4/3;object-fit:cover}
+.wt{padding:clamp(22px,2.6vw,34px);display:flex;flex-direction:column;gap:14px;flex:1}
+.wall{position:relative;display:flex;flex-direction:column;color:var(--ochre-ink);background-color:var(--ochre)}
+.c2 .wall{background-color:var(--sage)}.c3 .wall{background-color:var(--celadon)}
+.wall .kind{font-size:15px;opacity:.85}
+.wall h3{font-size:clamp(26px,2.8vw,36px);color:var(--ochre-ink)}
+.wall .promise{font-size:17px;line-height:1.5}
+.wall .go{margin-top:auto;display:flex;flex-wrap:wrap;gap:10px}
+.wall .go a{display:inline-flex;align-items:center;min-height:44px;padding:8px 18px;border:1.5px solid var(--ochre-ink);border-radius:999px;color:var(--ochre-ink);text-decoration:none;font-weight:500;font-size:15px;background:rgba(242,235,220,.35)}
+.wall .go a:hover{background:rgba(242,235,220,.7)}
+.notes{align-content:start;margin:0;padding:clamp(20px,3vw,36px) 0 clamp(20px,3vw,36px) clamp(20px,3vw,40px);border-bottom:2px solid var(--slab);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:18px 32px}
+.notes div{display:flex;flex-direction:column;gap:2px}
+.notes dt{font-size:14px;color:var(--mute)}
+.notes dd{margin:0;font-size:16px;line-height:1.55}
+.notes .wide{grid-column:1/-1}
+.c2 .wall{order:2}.c2 .notes{order:1;padding-left:0;padding-right:clamp(20px,3vw,40px)}
+@media(max-width:820px){.case{grid-template-columns:minmax(0,1fr)}.case:nth-child(n){margin-left:0}.c2 .wall{order:0}.c2 .notes{order:1;padding-right:0}.notes{padding-left:0}}
+@media(max-width:520px){.notes{grid-template-columns:minmax(0,1fr)}}
+@media(min-width:821px){
+.case{grid-template-columns:repeat(12,minmax(0,1fr));grid-template-rows:auto auto;align-items:center}
+.case:nth-child(n){margin-left:0}
+.case .wall{display:contents}
+.case .wimg{grid-column:1/9;grid-row:1;aspect-ratio:16/10}
+.case .wt{grid-column:8/13;grid-row:1;position:relative;z-index:1;align-self:center;margin:32px 0}
+.case.c2 .wimg{grid-column:5/13}.case.c3 .wimg{object-position:50% 0%}.case.c2 .wt{grid-column:1/6}
+.case .notes{grid-column:1/-1;grid-row:2;order:0;padding:28px 0 32px;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px 28px}
+.case .notes .wide{grid-column:span 2}
+}
+.wt{color:var(--ochre-ink);background-color:var(--ochre)}
+.c2 .wt{background-color:var(--sage)}.c3 .wt{background-color:var(--celadon)}
+.wt .kind{font-size:15px;opacity:.85}.wt h3{font-size:clamp(26px,2.6vw,34px);color:var(--ochre-ink)}
+.wt .go{margin-top:6px}
+.wt .go button,.pdf button{display:inline-flex;align-items:center;min-height:44px;padding:8px 18px;border:1.5px solid var(--ochre-ink);border-radius:999px;color:var(--ochre-ink);font:500 15px var(--sans);background:rgba(242,235,220,.35);cursor:pointer}
+.wt .go button:hover,.pdf button:hover{background:rgba(242,235,220,.7)}
+.pdf{display:flex;flex-direction:column;align-items:flex-start;gap:10px}.pdf[hidden]{display:none}.pdf .fld{width:100%;max-width:360px}
+.pdf button:disabled{opacity:.6;cursor:wait}.pdf .done a{color:var(--ochre-ink);font-weight:500}
+@media(max-width:900px){
+.loop{grid-template-columns:minmax(0,1fr);gap:28px;padding:0 0 52px 36px}
+.loop li{display:grid;grid-template-columns:96px minmax(0,1fr);grid-template-rows:auto 1fr;align-content:start;gap:4px 18px;padding-right:0}
+.loop .o{width:96px;height:96px;grid-row:span 2}.loop h3.o{font-size:13.5px;padding:8px}
+.loop li::after,.loop li:not(:last-of-type)::after{content:"";position:absolute;display:block;top:96px;left:47px;right:auto;bottom:-28px;border-top:0;border-left:2px dotted var(--line)}
+.loop li:last-of-type::after{bottom:-52px}.loop::before{display:none}
+.loop::after{display:block;left:0;right:auto;top:48px;bottom:10px;width:36px;height:auto;border:2px dashed var(--line);border-right:0;border-radius:24px 0 0 24px}
+.back{display:block;left:36px;transform:none;top:auto;bottom:0;padding:0 8px;line-height:20px}
+}
+@media(max-width:820px){.case .wall{background:none}.case .wt{margin:-48px 16px 0;position:relative}}
+
+</style>
+<section class="band work" id="work">
+  <div class="in">
+    <h2 class="lvl">frameworks</h2>
+    <div class="how" id="how">
+      <p class="intro">Knowledge about learning is too often made far from classrooms, and in one tradition. Ours begins in practice and draws on many. We share it the way open source shares code, free to use, adapt and improve, so each person who uses it carries the ripples further than we could alone.</p>
+      <ol class="loop">
+        <li><h3 class="o">Practice from inside</h3><p>We start inside the work: teaching, coaching, facilitating and running experiments in classrooms, schools and networks.</p></li>
+        <li><h3 class="o">Follow the emergent question</h3><p>Questions emerge that have no ready answers: why learners stall on their own projects, why schools struggle to decide together. We stay with them and hone in on what would unlock the work.</p></li>
+        <li><h3 class="o">Learn across traditions</h3><p>We gather what's happening and look beyond the dominant Western canon, to the many ways communities have long learned, decided and changed.</p></li>
+        <li><h3 class="o">Share openly</h3><p>We shape what we learn into open guides that others can use, adapt and challenge. Each guide keeps changing as it travels.</p></li>
+        <span class="back" aria-hidden="true">and back into practice</span>
+      </ol>
+    </div>
+
+    <article class="case c3">
+      <div class="wall"><img class="wimg" src="img/deciding.webp" alt="Students, a teacher and parents seated in a circle around a low table, placing stones into bowls." width="1232" height="928"><div class="wt">
+        <h3>Deciding Together</h3>
+        <p class="promise">A field guide to how groups in and around schools can choose how they decide, with 25 ways to decide together.</p>
+        <div class="go"><a href="https://welearnwegrow.github.io/deciding-together/">Open the field guide</a></div>
+      </div></div>
+      <dl class="notes">
+        <div><dt>What we kept seeing</dt><dd>Most groups in and around schools default to two ways to decide: the person in charge makes the call, or everyone votes and the majority wins.</dd></div>
+        <div><dt>Began in</dt><dd>Advocating for democratic practices in international schools.</dd></div>
+        <div><dt>What it became</dt><dd>25 ways to decide together, each set next to the social forces that shape it, and how to form proposals before the decision.</dd></div>
+        <div><dt>Who it's for</dt><dd>Students in councils and clubs, teachers, parents, principals and owners, boards, policy makers, and the NGOs and universities that work with schools.</dd></div>
+      </dl>
+    </article>
+
+    <article class="case c2">
+      <div class="wall"><img class="wimg" src="img/islands.webp" alt="A linocut of small islands in a calm lagoon, each with people learning together in a different way, linked by stepping stones and a bridge to a central stone carved with a compass." width="1145" height="860"><div class="wt">
+        <h3>Systems Change Learning Guide</h3>
+        <p class="promise">What we need to learn in order to intervene in complex systems, and a route and resources for learning it. Co-created with Raïsa Mirza.</p>
+        <div class="go"><a href="https://welearnwegrow.github.io/capacities/">Open the guide</a></div>
+      </div></div>
+      <dl class="notes">
+        <div><dt>What we kept seeing</dt><dd>A lack of resources for beginners, especially young changemakers just starting out with systems change, and for the educators designing courses for them.</dd></div>
+        <div><dt>Began in</dt><dd>Teaching systems change to young changemakers across a fellowship and online courses.</dd></div>
+        <div><dt>What it became</dt><dd><span class="g">A map of those capacities and a route for learning them, so a person or team can see where they stand.</span></dd></div>
+        <div><dt>Who it's for</dt><dd>Educators, program designers, school leaders, policy advocates, community organizers and funders working with young people. Not tied to one setting, it gives a flexible backbone for formal, non-formal and informal learning programs.</dd></div>
+      </dl>
+    </article>
+
+    <article class="case c1">
+      <div class="wall"><img class="wimg" src="img/dyol.webp" alt="A young learner in jeans and a kurta writing in a notebook on the steps of a brick and concrete building, a laptop and seedlings beside her." width="1232" height="928"><div class="wt">
+        <h3>Design Your Own Learning</h3>
+        <p class="promise">A guided workbook to master learning how to learn.</p>
+        <div class="go"><a href="https://www.amazon.co.uk/dp/B0GV2SK6N1">Get the hardcopy</a><button type="button" id="pdf-open" aria-expanded="false" aria-controls="pdf-form">Download free PDF</button></div>
+        <form class="pdf" id="pdf-form" hidden novalidate><label class="fld"><span>Your email, and the PDF is yours</span><input id="pdf-email" name="email" type="email" autocomplete="email" required><em class="err" id="pdf-err"></em></label><input type="checkbox" name="botcheck" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true"><button type="submit" id="pdf-send">Get the PDF</button><p class="done" id="pdf-done" role="status" aria-live="polite"></p></form>
+      </div></div>
+      <dl class="notes">
+        <div><dt>What we kept seeing</dt><dd><span class="g">Learners in self-directed and project-based programs stall less on content than on planning, tracking and reflecting on their own learning.</span></dd></div>
+        <div><dt>Began in</dt><dd>Coaching students through self-directed projects, as their teacher.</dd></div>
+        <div><dt>What it became</dt><dd><span class="g">A four-step process for learning how to learn, with reflections along the way.</span></dd></div>
+        <div><dt>Who it's for</dt><dd><span class="g">Learners of any age steering their own projects, and the teachers, coaches and parents who support them.</span></dd></div>
+      </dl>
+    </article>
+
+  </div>
+</section>
+
+
+
+
+
+
+<style>
+.tools{background:var(--paper-2)}
+.trellis{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:28px 36px}
+.trellis li{display:grid;grid-template-columns:52px minmax(0,1fr);gap:4px 16px;align-items:start}
+.ring{grid-row:span 2;width:52px;height:52px;border-radius:50%;border:3px dotted var(--ochre)}
+.trellis li:nth-child(3n+2) .ring{border-color:var(--sage)}.trellis li:nth-child(3n) .ring{border-color:var(--celadon)}
+.trellis a{font:500 17px var(--sans);color:var(--ink);text-decoration:none}
+.trellis a:hover{color:var(--terra);text-decoration:underline}
+.trellis p{font-size:15px;color:var(--soft);line-height:1.5}
+</style>
+
+<style>
+.write .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:32px 64px}
+.write .lvl{grid-column:1/-1;margin-bottom:0}
+.write h3{font:500 15px var(--sans);color:var(--mute);margin-bottom:10px}
+.pubs{list-style:none;margin:0;padding:0;border-top:2px solid var(--slab)}
+.pubs li{display:grid;grid-template-columns:4.2em minmax(0,1fr);gap:16px;padding:14px 0;border-bottom:1px dotted var(--line)}
+.pubs .y{font:300 15px var(--sans);color:var(--mute);white-space:nowrap;padding-top:2px}
+.pubs a,.pubs .t{font:700 16px/1.4 var(--serif);color:var(--ink);text-decoration:none}
+.pubs a:hover{color:var(--terra)}
+.more{margin-top:14px;font-size:15px}
+.write h3.ed-h{margin-top:32px}
+.write{padding-top:0}
+.path .write{margin-top:clamp(48px,6vw,88px)}
+.write h3.wsub{font:300 24px/1.2 var(--sans);color:var(--ink);grid-column:1/-1;margin:0}
+.pubs .w{display:block;font-size:14px;color:var(--mute);margin-top:2px}
+@media(max-width:820px){.write .in{grid-template-columns:minmax(0,1fr)}}
+</style>
+
+    
+    
+
+<style>
+.lvimg{margin:clamp(32px,4vw,56px) 0 clamp(20px,2.5vw,32px)}
+.lvintro{max-width:66ch;color:var(--soft);font-size:17px;margin:0 0 22px}
+.levels{border-top:2px solid var(--slab)}
+.lvrow{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,3fr);gap:14px 40px;padding:24px 0;border-bottom:1px dotted var(--line);position:relative}
+.lvrow:last-child{border-bottom:2px solid var(--slab)}
+.lvname h4{font:300 clamp(21px,2vw,27px)/1.15 var(--sans);margin:0;display:flex;align-items:center;gap:10px}
+.lvname h4::before{content:"";flex:none;width:16px;height:16px;border-radius:50%;border:3px dotted var(--ochre)}
+.lvrow:nth-child(2) h4::before{border-color:var(--sage)}.lvrow:nth-child(3) h4::before{border-color:var(--celadon)}.lvrow:nth-child(4) h4::before{border-color:var(--terra)}
+.lvname small{display:block;font-size:13.5px;color:var(--mute);margin:4px 0 0 26px}
+.lvitems{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:16px 32px}
+.lvitems li{display:flex;flex-direction:column;gap:2px}
+.lvitems .yr{font:300 14px var(--sans);color:var(--mute);white-space:nowrap}
+.lvitems b{font:700 16.5px/1.3 var(--serif);color:var(--ink)}
+.lvitems p{font-size:15px;line-height:1.5;color:var(--soft);margin-top:4px}
+@media(max-width:760px){.lvrow{grid-template-columns:minmax(0,1fr)}}
+.path{background:var(--paper-2);padding-top:clamp(24px,3.5vw,56px)}
+.bio{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:32px 56px;margin-bottom:clamp(40px,5vw,72px)}
+.bio p{color:var(--soft);font-size:17px;max-width:66ch}
+.bio b{color:var(--ink);font-weight:500}
+.bio p+p{margin-top:14px}
+.who-h{font-size:22px;margin-bottom:12px}
+.collab{margin-top:28px;border-top:1px dotted var(--line);padding-top:20px}
+.simg{margin:0}.simg img{display:block;width:100%;max-width:320px;height:auto;margin-left:auto;mix-blend-mode:multiply;--cloud:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 125' preserveAspectRatio='none'%3E%3Cfilter id='b' x='-30%25' y='-30%25' width='160%25' height='160%25'%3E%3CfeGaussianBlur stdDeviation='5'/%3E%3C/filter%3E%3Cg filter='url(%23b)'%3E%3Cellipse cx='50' cy='58' rx='31' ry='41'/%3E%3Ccircle cx='29' cy='30' r='15'/%3E%3Ccircle cx='51' cy='22' r='14'/%3E%3Ccircle cx='72' cy='31' r='15'/%3E%3Ccircle cx='80' cy='60' r='13'/%3E%3Ccircle cx='73' cy='92' r='15'/%3E%3Ccircle cx='49' cy='103' r='14'/%3E%3Ccircle cx='27' cy='92' r='15'/%3E%3Ccircle cx='20' cy='60' r='13'/%3E%3C/g%3E%3C/svg%3E");-webkit-mask-image:var(--cloud);mask-image:var(--cloud);-webkit-mask-size:100% 100%;mask-size:100% 100%;-webkit-mask-repeat:no-repeat;mask-repeat:no-repeat}
+:root[data-theme=dark] .simg img{mix-blend-mode:normal;opacity:.92}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]) .simg img{mix-blend-mode:normal;opacity:.92}}
+.sub-h{font:300 24px/1.2 var(--sans);margin-bottom:8px;letter-spacing:0}
+@media(max-width:820px){.bio{grid-template-columns:minmax(0,1fr)}.simg img{max-width:300px;margin-left:0}}
+.stair{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));align-items:start}
+.step{position:relative;border-top:2px solid var(--slab);padding:16px clamp(12px,1.6vw,22px) 0 0}
+.step:nth-child(1){margin-top:200px}.step:nth-child(2){margin-top:150px}.step:nth-child(3){margin-top:100px}.step:nth-child(4){margin-top:50px}
+.step:nth-child(n+2)::before{content:"";position:absolute;left:0;top:-2px;width:2px;height:52px;background:var(--slab)}
+.step:nth-child(n+2){padding-left:16px}
+.step .yrs{font:300 15px var(--sans);color:var(--mute)}
+.step h3{font-size:22px;margin:6px 0 10px}
+.step p{font-size:15px;line-height:1.55;color:var(--soft)}
+.step p+p{margin-top:8px}
+.before{margin-top:40px;max-width:70ch;color:var(--soft);font-size:16px}
+@media(max-width:900px){.stair{grid-template-columns:minmax(0,1fr)}.step:nth-child(n){margin:0;padding:0 0 24px 22px;border-top:0;border-left:2px solid var(--slab)}.step:nth-child(n)::before{left:-8px;top:4px;width:14px;height:14px;border-radius:50%;border:2.5px dotted var(--ochre);background:var(--paper-2)}.step:first-child::before{content:"";position:absolute}}
+</style>
+<section class="band path" id="studio">
+  <div class="in">
+    <h2 class="lvl">about</h2>
+    <div class="bio">
+      <div>
+        <h3 class="who-h">Jaya Ramchandani, founder</h3>
+        <p>Jaya's work in education has run in parallel strands. In classrooms, she taught IB physics at UWC ISAK Japan; physics, NGSS science and theory of knowledge at the United Nations International School; and at UWC Atlantic College, taught physics and contributed to the systems transformation pathway. Alongside teaching, she has run We Learn, We Grow since 2017, working with schools, foundations and civil society organizations on strategy, curricula and professional development.</p>
+        <p>Her public learning work started earlier. She managed Universe in a Box, a hands-on astronomy kit distributed across UNAWE's 54-country network, and co-directed the public festivals The Story of Light (2015) and The Story of Space (2017) in Goa. She also spent over a decade in startups: editing and writing at Cactus Communications, leading the editorial division at Crimson Interactive, and co-founding Sirius Interactive. <a href="https://www.linkedin.com/in/jayar/">Her full path is on LinkedIn</a>.</p>
+      </div>
+      <figure class="simg"><img src="img/jaya.webp" alt="Jaya Ramchandani, smiling, in a portrait printed in two tones." width="500" height="625"></figure>
+      
+    </div>
+    
+    
+    <div class="write" id="writing"><div class="in"><div>
+      <h3>Publications</h3>
+      <ul class="pubs">
+        <li><span class="y">2026</span><div><a href="https://www.thehindu.com/education/as-the-west-hits-pause-on-ai-in-schools-india-rushes-in-without-a-debate/article71707975.ece">As the West hits pause on AI in schools, India rushes in without a debate</a><span class="w">The Hindu, opinion</span></div></li>
+        <li><span class="y">2026</span><div><a href="https://medium.com/catalyst-now-igniting-systems-change/how-three-young-women-are-nudging-energy-systems-in-asia-towards-more-just-transitions-4c5f91d6b954">How three young women are nudging energy systems in Asia toward more just transitions</a><span class="w">Catalyst Now</span></div></li>
+        <li><span class="y">2024</span><div><a href="https://www.tieonline.com/article/5617/what-does-decolonized-international-education-look-like-">What Does Decolonized International Education Look Like?</a><span class="w">The International Educator</span></div></li>
+        <li><span class="y">2023</span><div><a href="https://www.tieonline.com/article/3574/roadmap-to-action">The Future of Education: Alive and Flourishing</a><span class="w">The International Educator, with Cary Reid</span></div></li>
+        <li><span class="y">2019</span><div><a href="https://astro4edu.org/media/bigideas_images/BigIdeas_v2.0.pdf">Big Ideas in Astronomy: A Proposed Definition of Astronomy Literacy</a><span class="w">IAU Commission C1, Astronomy Education and Development, co-author</span></div></li>
+        <li><span class="y">2019</span><div><a href="https://drive.google.com/file/d/11SRhFZe5YxfqMeZDHb41462o9i8iW-Yx/view?usp=sharing">The Story of Space (2017): Post-Festival Catalogue</a><span class="w">The Story Of Foundation</span></div></li>
+        <li><span class="y">2019</span><div><a href="https://theprint.in/india/education/the-future-is-here-but-our-education-systems-are-stuck-in-the-past/234658/">The Future is Here, But Our Education Systems Are Stuck in the Past</a><span class="w">The Print</span></div></li>
+        <li><span class="y">2018</span><div><a href="https://science.thewire.in/the-sciences/the-politics-of-indian-pseudoscience-and-what-we-need-to-do-to-tame-it/">The Politics of Indian Pseudoscience and What We Need to Do to Tame It</a><span class="w">The Wire Science</span></div></li>
+        <li><span class="y">2016</span><div><a href="https://www.aanda.org/articles/aa/full_html/2016/02/aa26308-15/aa26308-15.html">Classifying the embedded young stellar population in Perseus and Taurus and the LOMASS database</a><span class="w">Astronomy &amp; Astrophysics, co-author</span></div></li>
+      </ul>
+    </div>
+    <div>
+      <h3>Selected articles</h3>
+      <ul class="pubs">
+        <li><span class="y">2026</span><div><a href="https://jayaramchandani.substack.com/p/onaiuse">Where is my line on the use of AI</a></div></li>
+        <li><span class="y g">2026</span><div><a href="https://welearnwegrow.github.io/actides/">The Tides of Atlantic College: An Explainer</a></div></li>
+        <li><span class="y">2025</span><div><a href="https://welearnwegrow.medium.com/six-archetypes-of-learner-engagement-5796124d2499">Six archetypes of learner engagement</a></div></li>
+        <li><span class="y">2025</span><div><a href="https://welearnwegrow.medium.com/12-systems-change-roles-that-young-people-can-play-today-2fd7a30887d3">12 systems change roles for young people</a></div></li>
+        <li><span class="y">2021</span><div><a href="https://welearnwegrow.medium.com/what-is-project-based-learning-4cdbecfe10ae">What is Project-Based Learning?</a></div></li>
+        <li><span class="y">2020</span><div><a href="https://welearnwegrow.medium.com/learner-agency-lifelong-learning-6ce81ffba474">Learner Agency &amp; Lifelong Learning</a></div></li>
+        <li><span class="y">2020</span><div><a href="https://welearnwegrow.medium.com/learning-in-the-time-of-corona-part-1-c395d9c6df54">What is Self-Directed Learning?</a></div></li>
+        <li><span class="y">2019</span><div><a href="https://welearnwegrow.medium.com/autonomous-learning-for-the-21st-century-say-hell-yeah-6c31ad60237b">Is no curriculum, no classrooms, no teachers, and no assessment (in short, No Education) the future of learning?</a></div></li>
+        <li><span class="y">2019</span><div><a href="https://welearnwegrow.medium.com/successful-collaboration-starts-with-eight-simple-rules-bbf60ee47498">How to Collaborate?</a></div></li>
+        <li><span class="y">2019</span><div><a href="https://welearnwegrow.medium.com/best-practices-in-high-school-education-in-the-21st-century-1afd99087321">Best practices in high school education in the 21st century</a></div></li>
+        <li><span class="y">2018</span><div><a href="https://welearnwegrow.medium.com/artists-and-scientists-same-same-but-different-d0ed943d7fec">Artists and scientists: Why Collaborate?</a></div></li>
+        <li><span class="y">2018</span><div><a href="https://welearnwegrow.medium.com/the-paradox-of-learning-in-the-21st-century-75a0e35cb013">The Paradox of Learning in the 21st Century</a></div></li>
+        <li><span class="y">2017</span><div><a href="https://welearnwegrow.medium.com/the-story-of-light-festival-freeconomics-de4f9f8d5454">The Story of Light: Festival Freeconomics</a></div></li>
+        <li><span class="y">2017</span><div><a href="https://welearnwegrow.medium.com/what-is-transdisciplinary-13c16eacf57d">What is transdisciplinary?</a></div></li>
+      </ul>
+    </div>
+    </div></div>
+    <div class="levels" hidden><div class="lvrow"><div class="lvname"><h4>the public</h4><small>learning in shared spaces</small></div><ul class="lvitems"><li><span class="yr">2015</span><div><b>The Story of Light</b><p>India's first science-meets-art public festival: 15,000 people, 62 events, 14 countries, in Goa's public spaces. Recognized within the UN International Year of Light.</p></div></li><li><span class="yr">2017</span><div><b>The Story of Space</b><p>About 50 projects chosen from 260 proposals, across 17 venues, for students, educators, artists and families.</p></div></li><li><span class="yr">2025 to now</span><div><b>Writing in public</b><p>Essays on learning and systems change, and an op-ed on AI in India's schools in The Hindu.</p></div></li></ul></div><div class="lvrow"><div class="lvname"><h4>networks and fields</h4><small>people who connect educators</small></div><ul class="lvitems"><li><span class="yr">2012 to 2014</span><div><b>Universe Awareness</b><p>Universe in a Box, a hands-on astronomy kit for 4 to 10 year olds, produced and distributed across 54 countries.</p></div></li><li><span class="yr">2016 to 2026</span><div><b>astroEDU</b><p>Editor at large and steering committee for a platform where educators review and remix activities.</p></div></li><li><span class="yr">2025 to now</span><div><b>Global South Learning Voices</b><p>Editor, with the Learning Designers Community, Learning Planet Institute and Catalyst Now.</p></div></li></ul></div><div class="lvrow"><div class="lvname"><h4>organizations and their people</h4><small>building teams, and working with them</small></div><ul class="lvitems"><li><span class="yr">2004 to 2017</span><div><b>Running organizations</b><p>Edited over 2,000 research papers at Cactus Communications, built Enago's editorial division to a team of 35 and a pool of over 100 editors, and co-founded Sirius Interactive.</p></div></li><li><span class="yr">2017 to now</span><div><b>Consulting</b><p>Courses for Luminate and Omidyar Network, coaching for The Gender Lab, strategy for Learn Through Stories, and the Resilience Fund fellowship.</p></div></li></ul></div><div class="lvrow"><div class="lvname"><h4>schools and curricula</h4><small>what gets taught, and how</small></div><ul class="lvitems"><li><span class="yr">2018 to 2026</span><div><b>In the classroom</b><p>Physics, theory of knowledge and science at UWC ISAK Japan, the United Nations International School in New York and UWC Atlantic College.</p></div></li><li><span class="yr">2021 to now</span><div><b>Curricula and pathways</b><p>The IB's 16+ curriculum review, courses for The School of Humanity and Crimson Interactive, and strategic direction for Papagoya Microschools.</p></div></li></ul></div></div>
+
+  </div>
+</section>
+<div class="slab"></div>
+
+<style>
+.contact{position:relative;z-index:2;padding-bottom:0}
+.contact .in{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:40px 64px;align-items:start}
+.contact h2.big{font-size:clamp(30px,4vw,48px);margin-bottom:18px}
+.offers{list-style:none;margin:20px 0 0;padding:0;display:flex;flex-direction:column;gap:12px}
+.offers li{display:grid;grid-template-columns:22px minmax(0,1fr);gap:12px;font-size:16px;color:var(--soft)}
+.offers li::before{content:"";width:18px;height:18px;margin-top:4px;border-radius:50%;border:2.5px dotted var(--ochre)}
+.offers b{color:var(--ink);font-weight:500}
+.reach{background:var(--clay);color:var(--ochre-ink);padding:clamp(24px,3vw,40px)}
+.reach h3{font-size:26px;color:var(--ochre-ink);margin-bottom:10px}
+.reach p{font-size:16px}
+.reach form{display:flex;flex-direction:column;gap:14px;margin-top:18px}
+.chips{border:0;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:8px}
+.chips legend{font-size:14px;margin-bottom:8px;padding:0}
+.chips label{cursor:pointer}
+.chips input{position:absolute;opacity:0;width:1px;height:1px}
+.chips span{display:inline-flex;align-items:center;min-height:40px;padding:6px 14px;border:1.5px solid var(--ochre-ink);border-radius:999px;font-size:14.5px;background:rgba(242,235,220,.35)}
+.chips input:checked+span{background:var(--ochre-ink);color:#F2EBDC}
+.chips input:focus-visible+span{outline:2px solid var(--ochre-ink);outline-offset:2px}
+.row2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.fld{display:flex;flex-direction:column;gap:4px;font-size:14px}
+.fld small{opacity:.75}
+.fld input,.fld textarea{font:16px var(--sans);color:#2B2010;background:#FBF7EE;border:1.5px solid rgba(43,32,16,.45);border-radius:8px;padding:10px 12px;width:100%}
+.fld textarea{resize:vertical;min-height:110px}
+.fld input:focus,.fld textarea:focus{outline:2px solid var(--ochre-ink);outline-offset:1px}
+.err{font-style:normal;font-size:13px;color:#7A1F0E;min-height:0}
+.hp{position:absolute;left:-9999px}
+#enq-send{align-self:flex-start;min-height:46px;padding:10px 24px;border:0;border-radius:999px;background:var(--ochre-ink);color:#F2EBDC;font:500 16px var(--sans);cursor:pointer}
+#enq-send:disabled{opacity:.6;cursor:wait}
+.done{font-size:15px;font-weight:500;min-height:0}
+.reach .alt{margin-top:22px;padding-top:16px;border-top:1px dotted rgba(43,32,16,.5);font-size:14px}
+.altlinks{display:flex;flex-wrap:wrap;gap:10px;margin-top:8px}
+.altlinks a{display:inline-flex;align-items:center;min-height:44px;padding:8px 18px;border:1.5px solid var(--ochre-ink);border-radius:999px;color:var(--ochre-ink);text-decoration:none;font:500 15px var(--sans);background:rgba(242,235,220,.35)}
+.altlinks a:hover{background:rgba(242,235,220,.7)}
+@media(max-width:520px){.row2{grid-template-columns:minmax(0,1fr)}}
+.reach .addr{font:500 clamp(18px,2vw,22px) var(--sans);margin:18px 0;overflow-wrap:anywhere}
+.reach .addr a{color:var(--ochre-ink)}
+.reach .links{display:flex;flex-wrap:wrap;gap:10px}
+.reach .links a,.reach button{display:inline-flex;align-items:center;min-height:44px;padding:8px 18px;border:1.5px solid var(--ochre-ink);border-radius:999px;color:var(--ochre-ink);text-decoration:none;font:500 15px var(--sans);background:rgba(242,235,220,.35);cursor:pointer}
+.reach .links a:hover,.reach button:hover{background:rgba(242,235,220,.7)}
+.reach .need{color:var(--ochre-ink);border-color:var(--ochre-ink)}
+.coda{margin:calc(-1 * clamp(60px,8vw,120px)) 0 0;position:relative;z-index:1}
+.coda img{display:block;width:100%;height:auto;mix-blend-mode:multiply}
+.reach{position:relative;z-index:2}
+@media(max-width:820px){.coda{margin-top:-40px}}
+:root[data-theme=dark] .coda img{mix-blend-mode:normal;opacity:.9}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]) .coda img{mix-blend-mode:normal;opacity:.9}}
+.contact .in{display:block}
+.reach{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.8fr);grid-template-areas:"h f" "p f" "a f";grid-template-rows:auto auto 1fr;column-gap:clamp(32px,4vw,64px)}
+.reach>h3{grid-area:h}.reach>p{grid-area:p;max-width:36ch}.reach>form{grid-area:f;margin-top:0}.reach>.alt{grid-area:a;align-self:start}
+@media(max-width:820px){.reach{grid-template-columns:minmax(0,1fr);grid-template-areas:"h" "p" "f" "a";grid-template-rows:auto}.reach>p{max-width:none}.reach>form{margin-top:18px}}
+</style>
+<section class="band contact" id="contact">
+  <div class="in">
+    <div class="reach">
+      <h3>start a conversation</h3>
+      <p>Tell us a little about your school or organization and what you are trying to change.</p>
+      <form id="enq" novalidate>
+        <fieldset class="chips"><legend>I'm interested in</legend>
+          <label><input type="checkbox" name="interest" value="Strategy and program design"><span>strategy and program design</span></label>
+          <label><input type="checkbox" name="interest" value="Curriculum and course development"><span>curriculum and course development</span></label>
+          <label><input type="checkbox" name="interest" value="Professional development"><span>professional development</span></label>
+          <label><input type="checkbox" name="interest" value="Frameworks and knowledge-sharing"><span>frameworks and knowledge-sharing</span></label>
+          <label><input type="checkbox" name="interest" value="Something else"><span>something else</span></label>
+        </fieldset>
+        <div class="row2">
+          <label class="fld"><span>Your name</span><input id="enq-name" name="name" autocomplete="name" required><em class="err" id="err-name"></em></label>
+          <label class="fld"><span>Your email</span><input id="enq-email" name="email" type="email" autocomplete="email" required><em class="err" id="err-email"></em></label>
+        </div>
+        <label class="fld"><span>Organization or context <small>(optional)</small></span><input id="enq-org" name="org" autocomplete="organization"></label>
+        <label class="fld"><span>How would you like to work together?</span><textarea id="enq-msg" name="msg" rows="4" required></textarea><em class="err" id="err-msg"></em></label>
+        <input type="checkbox" name="botcheck" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+        <button type="submit" id="enq-send">Send message</button>
+        <p id="enq-done" class="done" role="status" aria-live="polite"></p>
+      </form>
+      <div class="alt">
+        <p>Elsewhere</p>
+        <div class="altlinks"><a href="https://www.linkedin.com/in/jayar/">Connect on LinkedIn</a><a href="https://jayaramchandani.substack.com/" id="substack">Subscribe on Substack</a></div>
+      </div>
+    </div>
+  </div>
+</section>
+<figure class="coda"><img src="img/contact4.webp" alt="Two women in conversation at a low table in a courtyard with jaali walls and an open carved door, one in a sari and one in a shirt with a laptop, an empty chair waiting beside them." width="1680" height="720"></figure>
+
+<style>
+.foot{border-top:2px solid var(--slab);padding:22px max(5vw,16px) 32px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px 24px;font-size:14px;color:var(--mute)}
+.foot a{color:var(--mute)}
+</style>
+<footer class="foot"><span>We Learn, We Grow, founded by Jaya Ramchandani</span><span><a href="#top">back to the top</a></span></footer>
+
+<script>
+{
+  const wide = matchMedia('(min-width:821px)');
+  const syncWho = () => document.querySelectorAll('.who-d').forEach(d => { d.open = wide.matches; });
+  syncWho(); wide.addEventListener('change', syncWho);
+  const KEY = 'ac8b74d9-633d-4c7a-b743-5949d7abe91a';
+  const f = document.getElementById('enq'), btn = document.getElementById('enq-send'), done = document.getElementById('enq-done');
+  const v = id => document.getElementById(id).value.trim();
+  const setErr = (id, t) => { document.getElementById('err-' + id).textContent = t; };
+  ['name','email','msg'].forEach(id => document.getElementById('enq-' + id).addEventListener('input', () => setErr(id, '')));
+  f.addEventListener('submit', async e => {
+    e.preventDefault();
+    done.textContent = '';
+    const name = v('enq-name'), email = v('enq-email'), org = v('enq-org'), msg = v('enq-msg');
+    let ok = true;
+    if (!name) { setErr('name', 'Please add your name.'); ok = false; }
+    if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) { setErr('email', 'Please add a valid email.'); ok = false; }
+    if (!msg) { setErr('msg', 'Please add a few lines.'); ok = false; }
+    if (!ok) return;
+    const interests = [...f.querySelectorAll('input[name=interest]:checked')].map(x => x.value).join(', ');
+    btn.disabled = true; btn.textContent = 'Sending…';
+    try {
+      const r = await fetch('https://api.web3forms.com/submit', {
+        method: 'POST', headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
+        body: JSON.stringify({ access_key: KEY, subject: 'We Learn, We Grow enquiry' + (name ? ' from ' + name : ''), from_name: 'About page form',
+          'Full name': name, 'Contact email': email, 'Interested in': interests || 'Not specified', 'Organization or context': org, 'Their message': msg,
+          replyto: email, botcheck: f.botcheck.checked ? '1' : '' })
+      });
+      const j = await r.json();
+      if (!j.success) throw new Error('not sent');
+      f.reset();
+      done.textContent = 'Thank you, your message has been sent. We will be in touch.';
+    } catch (err) {
+      done.textContent = 'Something went wrong sending it. Please try again in a moment, or message Jaya on LinkedIn.';
+    }
+    btn.disabled = false; btn.textContent = 'Send message';
+  });
+}
+</script>
+<script>
+{
+  const KEY = 'ac8b74d9-633d-4c7a-b743-5949d7abe91a';
+  const PDF = 'https://drive.google.com/file/d/1ByDPBwzde-ChAmPlIS9_78harZ24eZoB/view?usp=sharing';
+  const SHEET = 'https://script.google.com/macros/s/AKfycbywXYdOAd-XwtqBfEGPjB-j7YiG7YzB-MEFm8-sUd65nNs2CVpPc9VhgnL36LJNv7eIDg/exec';
+  const open = document.getElementById('pdf-open'), f = document.getElementById('pdf-form');
+  const em = document.getElementById('pdf-email'), err = document.getElementById('pdf-err'), send = document.getElementById('pdf-send'), done = document.getElementById('pdf-done');
+  open.addEventListener('click', () => { const show = f.hidden; f.hidden = !show; open.setAttribute('aria-expanded', String(show)); if (show) em.focus(); });
+  em.addEventListener('input', () => { err.textContent = ''; });
+  f.addEventListener('submit', async e => {
+    e.preventDefault(); done.textContent = '';
+    const email = em.value.trim();
+    if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) { err.textContent = 'Please add a valid email.'; return; }
+    send.disabled = true; send.textContent = 'One moment…';
+    if (!f.botcheck.checked) fetch(SHEET, { method: 'POST', mode: 'no-cors', body: new URLSearchParams({ email: email, source: 'Design Your Own Learning' }) }).catch(() => {});
+    try {
+      const r = await fetch('https://api.web3forms.com/submit', { method: 'POST', headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
+        body: JSON.stringify({ access_key: KEY, subject: 'Design Your Own Learning PDF download', from_name: 'PDF download', 'Contact email': email, replyto: email, botcheck: f.botcheck.checked ? '1' : '' }) });
+      const j = await r.json(); if (!j.success) throw new Error('not sent');
+      done.innerHTML = 'Thank you. <a href="' + PDF + '" target="_blank" rel="noopener">Open the PDF</a>';
+    } catch (x) {
+      done.textContent = 'Something went wrong. Please try again in a moment.';
+    }
+    send.disabled = false; send.textContent = 'Get the PDF';
+  });
+}
+</script>
+</body>
+</html>
