@@ -125,6 +125,22 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--terra);outline-offs
 .svc-who summary:focus-visible{outline:2px solid var(--terra);outline-offset:2px}
 .svc-who details p{margin:0 0 14px;font-size:15px;line-height:1.55;color:var(--soft)}
 .praise{margin-top:clamp(48px,6vw,88px)}
+.qtrack{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;overscroll-behavior-x:contain;border-top:2px solid var(--slab)}
+.qtrack::-webkit-scrollbar{display:none}
+.qtrack:focus-visible{outline:2px solid var(--terra);outline-offset:3px}
+.qtrack>figure{flex:0 0 100%;scroll-snap-align:start;margin:0;padding:28px 0 0;display:flex;flex-direction:column;gap:16px}
+.qtrack blockquote{margin:0;max-width:60ch;font:400 clamp(17px,1.6vw,22px)/1.6 var(--serif);color:var(--ink)}
+.qtrack blockquote::before{content:"\201C"}.qtrack blockquote::after{content:"\201D"}
+.qtrack figcaption{font-size:14px;color:var(--mute)}
+.qnav{display:flex;align-items:center;gap:12px;margin-top:24px}
+.qnav button{width:44px;height:44px;border-radius:50%;border:1px solid var(--line);background:transparent;color:var(--ink);font:300 20px/1 var(--sans);cursor:pointer;display:grid;place-items:center}
+.qnav button:hover{border-color:var(--ochre)}
+.qnav button:disabled{opacity:.35;cursor:default;border-color:var(--line)}
+.qdots{display:flex;align-items:center}
+.qnav .qdots button{width:22px;height:44px;border:0;border-radius:0;background:none;padding:0}
+.qdots button::before{content:"";width:9px;height:9px;border-radius:50%;border:1.5px solid var(--mute);box-sizing:border-box}
+.qdots button:hover::before{border-color:var(--ochre)}
+.qdots button[aria-current=true]::before{background:var(--ochre);border-color:var(--ochre)}
 .feat{margin:0;display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:12px clamp(32px,4vw,64px);align-items:start;border-top:2px solid var(--slab);padding-top:24px}
 .pull{grid-row:span 2;margin:0;font:700 clamp(30px,3.6vw,52px)/1.15 var(--serif);color:var(--ink);letter-spacing:-.01em}
 .pull::before{content:"\201C"}.pull::after{content:"\201D"}
@@ -169,11 +185,10 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--terra);outline-offs
 <section class="band with" id="with">
   <div class="in">
     <h2 class="lvl">services</h2>
-    <p class="lead">Three ways to work with us, and some of the organizations we have done that work with.</p>
     <div class="svcs">
       <div class="svc-col s1">
         <article class="svc"><h3>strategy and program design</h3><p>For leaders deciding where a school, program or network should go next: strategic direction, pathway and fellowship design, curriculum review and assessment frameworks. We integrate adult learning frameworks, systems thinking and participatory design.</p></article>
-        <div class="svc-who"><p class="svc-who-h">Who we've done this with</p>
+        <div class="svc-who">
           <ul>
             <li><details><summary>Papagoya Microschools</summary><p>Designed the new high school pathway through a participatory, multi-stakeholder process.</p></details></li>
             <li><details><summary>Global Initiative Against Transnational Organized Crime (Resilience Fund)</summary><p>Designed the 2024 fellowship on fragility and systems change: concept note, call for participants and capacity-building for 10 fellows. Ongoing mentoring of field teams.</p></details></li>
@@ -184,7 +199,7 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--terra);outline-offs
       </div>
       <div class="svc-col s2">
         <article class="svc"><h3>curriculum and course development</h3><p>For schools and organizations that need courses, curricula or interdisciplinary units designed or rebuilt, in person or online, from lesson plans to hands-on learning kits.</p></article>
-        <div class="svc-who"><p class="svc-who-h">Who we've done this with</p>
+        <div class="svc-who">
           <ul>
             <li><details><summary>UWC Atlantic College</summary><p>Designed courses on complex adaptive systems, futures thinking and storytelling, and coached students through their own interventions in complex systems.</p></details></li>
             <li><details><summary>United Nations International School</summary><p>Designed interdisciplinary units on the Future of Energy and the Future of Transport, based on NGSS standards.</p></details></li>
@@ -194,24 +209,26 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--terra);outline-offs
         </div>
       </div>
       <div class="svc-col s3">
-        <article class="svc"><h3>professional development</h3><p>Workshops, short courses and peer coaching for teams of teachers, staff and leaders building new capacities together. More than 400 people have taken part.</p></article>
-        <div class="svc-who"><p class="svc-who-h">Who we've done this with</p>
+        <article class="svc"><h3>professional development</h3><p>Workshops, short courses and peer coaching for teams of teachers, staff and leaders building new capacities together. Hundreds of educators have taken part.</p></article>
+        <div class="svc-who">
           <ul>
+            <li><details><summary>Teach For India (Firki) and Indian Principals Network</summary><p>Workshops for teachers and school leaders on AI use, interdisciplinary learning and deciding together.</p></details></li>
             <li><details><summary>Luminate, Omidyar Network</summary><p>Workshops on Shifting Power in the Room, in collaboration with Heather Gross.</p></details></li>
             <li><details><summary>The Gender Lab</summary><p>Built their internal learning program and trained staff in learning how to learn and peer coaching.</p></details></li>
             <li><details><summary>Sunaparanta Centre for the Arts</summary><p>Workshops on making collaborations work, for young artists in the annual SAIL program, 2021–2024.</p></details></li>
-            <li><details><summary>Teach For India (Firki)</summary><p>Workshops for teachers and school leaders on AI use and deciding together.</p></details></li>
-            <li><details><summary>Indian Principals Network</summary><p>Workshops for teachers and school leaders on interdisciplinary learning and AI use.</p></details></li>
+            
           </ul>
         </div>
       </div>
     </div>
     <div class="praise">
-      <figure class="feat"><p class="pull">Jaya is an asset, truly.</p><blockquote>The clarity with which Jaya has outlined a business strategy and its implementation for our developed research solution so it could translate onto the social space effectively, has been striking all through. She has also been a driving force in designing a robust assessment framework that could measure how our education solution impacted children and teachers. Jaya is an asset, truly.</blockquote><figcaption>Gayathri Thakoor, Chief Executive Officer, Learn Through Stories Foundation</figcaption></figure>
-      <div class="more-q">
+      <div class="qc" role="region" aria-roledescription="carousel" aria-label="What people say"><div class="qtrack" id="qtrack" tabindex="0">
+      
+        <figure><blockquote>We had the pleasure of having Jaya facilitate a “Teaching with ChatGPT” workshop for Firki (Teach For India’s online teacher education platform)… She made a complex topic accessible, guiding 400+ educators through practical ways to use ChatGPT… while clearly addressing its strengths and limitations. … Her warmth, clarity, and deep expertise made the session truly impactful.</blockquote><figcaption>Vanni Guru, Associate, In-service Program, Firki (Teach For India)</figcaption></figure>
+        <figure><blockquote>The clarity with which Jaya has outlined a business strategy and its implementation for our developed research solution so it could translate onto the social space effectively, has been striking all through. She has also been a driving force in designing a robust assessment framework that could measure how our education solution impacted children and teachers. Jaya is an asset, truly.</blockquote><figcaption>Gayathri Thakoor, Chief Executive Officer, Learn Through Stories Foundation</figcaption></figure>
         <figure><blockquote>Jaya Ramchandani is a wonderful, engaging, and thoughtful educator, who cares deeply about her students and what/how she teaches. She creates a positive and supportive learning environment, with high student engagement, and is eager to collaborate with her colleagues whenever possible to help move the conversation forward on best practices.</blockquote><figcaption>Antoine Delaitre, Principal, United Nations International School</figcaption></figure>
-        <figure><blockquote>Jaya Ramchandani is a young visionary, and the kind of person we need to lead a new generation of ideas and practices. I will be interested to follow her career and collaborate with her as the opportunities arise.</blockquote><figcaption>Lina Vincent, Curator and Program Manager, Sunaparanta Goa Centre for the Arts</figcaption></figure>
         <figure><blockquote>The very best in business for lifelong learning frameworks with an interdisciplinary approach. Delivers with experience and compassion, clear and clean, now and near-future facing strategies to win in the 21st century.</blockquote><figcaption>Shazeb Shaikh, Creative, Communication and Culture Leader</figcaption></figure>
+        <figure><blockquote>Jaya Ramchandani is a young visionary, and the kind of person we need to lead a new generation of ideas and practices. I will be interested to follow her career and collaborate with her as the opportunities arise.</blockquote><figcaption>Lina Vincent, Curator and Program Manager, Sunaparanta Goa Centre for the Arts</figcaption></figure></div><div class="qnav"><button type="button" id="qprev" aria-label="Previous quote">&larr;</button><span class="qdots" id="qdots"></span><button type="button" id="qnext" aria-label="Next quote">&rarr;</button></div>
       </div>
     </div>
   </div>
@@ -621,6 +638,23 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--terra);outline-offs
     }
     send.disabled = false; send.textContent = 'Get the PDF';
   });
+}
+</script>
+<script>
+{
+  const t = document.getElementById('qtrack'), prev = document.getElementById('qprev'), next = document.getElementById('qnext'), dots = document.getElementById('qdots');
+  const n = t.children.length;
+  const still = matchMedia('(prefers-reduced-motion:reduce)');
+  const ds = [...Array(n)].map((_, i) => { const b = document.createElement('button'); b.type = 'button'; b.setAttribute('aria-label', 'Quote ' + (i + 1) + ' of ' + n); b.addEventListener('click', () => go(i)); dots.appendChild(b); return b; });
+  const idx = () => Math.round(t.scrollLeft / t.clientWidth);
+  const go = i => t.scrollTo({ left: Math.max(0, Math.min(n - 1, i)) * t.clientWidth, behavior: still.matches ? 'auto' : 'smooth' });
+  const sync = () => { const i = idx(); ds.forEach((b, k) => b.setAttribute('aria-current', String(k === i))); prev.disabled = i <= 0; next.disabled = i >= n - 1; };
+  prev.addEventListener('click', () => go(idx() - 1));
+  next.addEventListener('click', () => go(idx() + 1));
+  t.addEventListener('keydown', e => { if (e.key === 'ArrowLeft') { e.preventDefault(); go(idx() - 1); } if (e.key === 'ArrowRight') { e.preventDefault(); go(idx() + 1); } });
+  t.addEventListener('scroll', () => requestAnimationFrame(sync), { passive: true });
+  addEventListener('resize', sync);
+  sync();
 }
 </script>
 </body>
